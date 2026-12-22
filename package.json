@@ -28,7 +28,7 @@
     "eslint-config-next": "16.4.6",
     "happy-dom": "21.0.4",
     "tailwindcss": "4.3.5",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "6.0.3"
   },
   "type": "module"
